@@ -3,6 +3,15 @@
 ## 📌 Overview
 A modern chat interface UI inspired by real-world messaging platforms, focusing on design, layout, and interactive components.
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Chat UI](https://img.shields.io/badge/Chat-UI-green?style=for-the-badge)
+![Messaging App](https://img.shields.io/badge/Messaging-App-blue?style=for-the-badge)
+![AI Chat UI](https://img.shields.io/badge/AI-Chatbot-purple?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-Design-purple?style=for-the-badge)
+
 ---
 
 ## 🛠️ Tech Stack
