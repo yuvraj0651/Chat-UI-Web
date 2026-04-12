@@ -30,6 +30,11 @@ A modern chat interface UI inspired by real-world messaging platforms, focusing 
 
 ---
 
+## Live Demo -
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=netlify)](https://chatversify-app.netlify.app/)
+
+---
+
 ## 🧠 Key Learnings
 - UI design patterns  
 - Layout structuring  
